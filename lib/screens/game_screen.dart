@@ -150,15 +150,19 @@ class _GameScreenState extends State<GameScreen> {
               isCurrentTurn: !_controller.isPlayerTurn,
             ),
 
-            const SizedBox(height: 8),
+            const SizedBox(height: 4),
 
-            // Chess board
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 12),
-              child: ChessBoardWidget(controller: _controller),
+            // Chess board — constrained to fit viewport
+            Expanded(
+              child: Center(
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  child: ChessBoardWidget(controller: _controller),
+                ),
+              ),
             ),
 
-            const SizedBox(height: 8),
+            const SizedBox(height: 4),
 
             // Player side info
             _PlayerBar(
