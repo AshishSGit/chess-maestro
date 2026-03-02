@@ -1,0 +1,19 @@
+# Flutter
+.dart_tool/
+.packages
+.pub/
+*.iml
+.idea/
+.metadata
+*.lock
+
+# Ignore native builds but keep web build for Railway deploy
+build/apk/
+build/ios/
+build/macos/
+build/linux/
+build/windows/
+
+# OS
+.DS_Store
+*.swp
