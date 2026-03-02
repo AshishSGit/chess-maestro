@@ -7,13 +7,14 @@ class AppTheme {
   static const Color surfaceElevated = Color(0xFF1C1C28);
   static const Color primaryGold = Color(0xFFC9A84C);
   static const Color primaryGoldLight = Color(0xFFE8C96A);
-  static const Color lightSquare = Color(0xFFF0D9B5);
-  static const Color darkSquare = Color(0xFF8B6914);
-  static const Color selectedSquare = Color(0xFF4CAF7D);
+  static const Color lightSquare = Color(0xFFEEDD88);
+  static const Color darkSquare = Color(0xFFB58863);
+  static const Color selectedSquare = Color(0xFF7FC97F);
   static const Color legalMoveEmpty = Color(0xFF4CAF7D);
   static const Color legalMoveCapture = Color(0xFFE94560);
   static const Color checkSquare = Color(0xFFE94560);
-  static const Color lastMoveHighlight = Color(0xFFD4A017);
+  static const Color lastMoveHighlight = Color(0xFFE8C56D);
+  static const Color boardBorder = Color(0xFF6B4226);
   static const Color textPrimary = Colors.white;
   static const Color textSecondary = Color(0xFF8888AA);
 

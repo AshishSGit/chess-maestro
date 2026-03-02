@@ -1,11 +1,11 @@
 {
-    "name": "chess_maestro",
-    "short_name": "chess_maestro",
+    "name": "Chess Maestro",
+    "short_name": "Chess Maestro",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0A0A0F",
+    "theme_color": "#C9A84C",
+    "description": "Play chess against AI opponents with a premium experience.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
